@@ -1,5 +1,6 @@
 {
   "wgsl-analyzer.inlayHints.structLayoutHints": true,
+  "wgsl-analyzer.server.path": "~/.vscode/extensions/wgsl-analyzer.wgsl-analyzer/server/wgsl-analyzer",
 
   "js/ts.implicitProjectConfig.checkJs": true,
 

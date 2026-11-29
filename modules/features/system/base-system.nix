@@ -1,5 +1,5 @@
 { self, ... }: {
-  flake.nixosModules.base-system = { pkgs, secrets, ... }: {
+  flake.nixosModules.base-system = { pkgs, ... }: {
     # Needed by GTK applications
     programs.dconf.enable = true;
 
@@ -17,9 +17,6 @@
       libGL
       openssl
     ];
-
-    # Github token for private repos
-    nix.settings.access-tokens = "github.com=${secrets.githubToken}";
 
     # ZRAM swap
     zramSwap = {

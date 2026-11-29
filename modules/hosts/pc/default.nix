@@ -3,7 +3,6 @@
     system = "x86_64-linux";
     specialArgs = {
       inherit inputs;
-      secrets = import "/home/chris/nixos/secrets.nix";
     };
     modules = [
       self.nixosModules.pc-configuration

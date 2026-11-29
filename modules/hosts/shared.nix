@@ -35,7 +35,6 @@
       useGlobalPkgs = true;
       extraSpecialArgs = {
         inherit inputs;
-        secrets = import "/home/chris/nixos/secrets.nix";
       };
 
       users.chris.imports = [self.homeModules.profile-chris];

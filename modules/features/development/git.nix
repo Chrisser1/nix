@@ -1,6 +1,6 @@
 { self, ... }: {
-  
-  flake.homeModules.git = { secrets, pkgs, ... }: {
+
+  flake.homeModules.git = { pkgs, ... }: {
     programs.git = {
       enable = true;
       lfs.enable = true;
@@ -12,10 +12,11 @@
       };
     };
 
-    home.file.".netrc".text = ''
-      machine github.com
-      login Chrisser1
-      password ${secrets.githubToken}
-    '';
+    # GitHub HTTPS auth via `gh auth login` (token stays in the keyring, not the Nix store).
+    # Run `gh auth login` once per machine after rebuilding.
+    programs.gh = {
+      enable = true;
+      gitCredentialHelper.enable = true;
+    };
   };
 }
