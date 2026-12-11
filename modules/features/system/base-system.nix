@@ -69,8 +69,9 @@
       alsa.enable = true;
       alsa.support32Bit = true;
       pulse.enable = true;
-      jack.enable = true;
     };
+    # JACK apps: run via `pw-jack <app>` (replaces deprecated services.pipewire.jack.enable)
+    environment.systemPackages = [ pkgs.pipewire.jack ];
 
     # Printing & USB auto-mounting
     services.printing.enable = true;

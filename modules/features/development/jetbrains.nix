@@ -1,9 +1,9 @@
 { ... }: {
   flake.homeModules.jetbrains = { pkgs, ... }: {
-    home.packages = with pkgs.jetbrains; [
-      # datagrip
-      idea
-      # goland
+    home.packages = with pkgs; [
+      # jetbrains.datagrip
+      intellij-idea
+      # jetbrains.goland
     ];
   };
 }

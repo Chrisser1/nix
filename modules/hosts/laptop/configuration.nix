@@ -15,7 +15,7 @@
       devices = ["nodev"];
       efiSupport = true;
       useOSProber = true;
-      theme = "${inputs.grubermeister.packages.${pkgs.stdenv.hostPlatform.system}.default}";
+      theme = "${inputs.grubermeister.packages.${pkgs.stdenv.hostPlatform.system}.grubermeister}";
 
       entryOptions    = "--unrestricted --class nixos";
       subEntryOptions = "--unrestricted --class nixos-generation";

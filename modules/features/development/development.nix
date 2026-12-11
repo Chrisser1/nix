@@ -34,7 +34,7 @@
 
       # Dev Tools
       devenv
-      (obsidian.override { electron = electron_44; })
+      obsidian
       blender
     ];
 
